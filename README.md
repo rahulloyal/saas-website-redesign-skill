@@ -35,28 +35,6 @@ Works seamlessly with **Claude Code**, **OpenAI Codex**, **Google Antigravity**,
 
 ---
 
-## What Makes This Skill Different?
-
-Most AI-generated websites share the same tired dark neon gradients, noisy eyebrow pills, clunky spacing, and broken mobile menus. This skill encodes a **real, production-tested redesign architecture** built from the ground up for **Altrope** — **adapted dynamically to any target brand**:
-
-1. **Brand-First Scraping (Zero Hardcoding):** Forces the AI agent to scrape and extract the target website's *own* colors, logo SVG, favicon, real photography, founder details, metrics, and copy first — never reusing another brand's palette.
-2. **Google Fonts Editorial Typography:** `Google Sans Flex` (variable optical sizing, tight `-0.025em` display tracking) paired with `Google Sans Code` for tabular stats and micro-labels.
-3. **Fixed Atmospheric Background:** Non-scrolling warm brand-tinted radial washes + subtle dual-density corner dot matrix across one seamless canvas (zero harsh section dividers).
-4. **Signature Double-Stroke Craft:** Thin high-contrast inner borders wrapped in soft low-opacity white outer halos on announcement pills, 3D dashboard frames, and portrait cards.
-5. **Flat Frosted Glass Navigation Dock:** Scroll-compacting pill navbar with sibling `Products` glass dropdown (bypassing nested `backdrop-filter` bugs), animated 3-line-to-X mobile icon, and spring-unfolding drawer.
-6. **Scroll-Linked Signature Motion:**
-   - Per-character rising & blurring **`SplitText`** gradient headlines + hover lift
-   - Cursor-proximity **`SpecularButton`** conic-gradient CTA ring
-   - 3D perspective **`ContainerScroll`** dashboard frame (dedicated desktop & mobile UI images)
-   - True arc-length **`TextLoop`** curved SVG wave ribbon moving bidirectionally with scroll
-   - Zero-bleed sticky **`ScrollStack`** proof cards + interactive **`GhostFibers`** canvas (paused offscreen via `IntersectionObserver`)
-   - Unified responsive **3D `Folder`** (works identically on mobile & desktop!) with straight centered portal card reader
-   - Bidirectional scroll-drawn **`HowItWorksTimeline`** vertical rail + animated bar chart
-7. **Anti-AI-Slop Copy Discipline:** No unnecessary eyebrow pills, no mid-sentence bullet dots (`·`) or em-dashes (`—`), concise point-to-point copy, equal heading weights, and single clear CTAs.
-8. **Mobile-First 60fps & Universal Static `dist/`:** Smooth route transitions with automatic scroll-to-top (`template.tsx`), throttled `GradualBlur`, mobile GPU optimizations, SEO JSON-LD, and ready-to-drop static `dist/` export for **Cloudflare**, **Vercel**, and **AWS**.
-
----
-
 ## Visual Showcase (12 Live Screenshots)
 
 ### Desktop Sections
@@ -84,11 +62,11 @@ Most AI-generated websites share the same tired dark neon gradients, noisy eyebr
   </tr>
   <tr>
     <td width="50%">
-      <strong>Our Founders (Double-Stroke + Seamless Fade)</strong><br/>
+      <strong>Our Founders Section</strong><br/>
       <img src="./screenshots/06-our-founders.png" alt="Our Founders 3-column grid with seamless bottom fade" width="100%" />
     </td>
     <td width="50%">
-      <strong>Interactive 3D Evidence Folder</strong><br/>
+      <strong>Interactive 3D Folder</strong><br/>
       <img src="./screenshots/08-evidence-folder.png" alt="Interactive 3D Case Files folder fanned open" width="100%" />
     </td>
   </tr>
@@ -98,7 +76,7 @@ Most AI-generated websites share the same tired dark neon gradients, noisy eyebr
       <img src="./screenshots/09-how-it-works.png" alt="How it works 3-step scroll-connected vertical timeline" width="100%" />
     </td>
     <td width="50%">
-      <strong>Minimal Centered Contact Us Page</strong><br/>
+      <strong>Contact Us Page</strong><br/>
       <img src="./screenshots/10-contact-page.png" alt="Minimal centered Contact Us page with WhatsApp CTA and form" width="100%" />
     </td>
   </tr>
@@ -124,6 +102,28 @@ Most AI-generated websites share the same tired dark neon gradients, noisy eyebr
     </td>
   </tr>
 </table>
+
+---
+
+## What Makes This Skill Different?
+
+Most AI-generated websites share the same tired dark neon gradients, noisy eyebrow pills, clunky spacing, and broken mobile menus. This skill encodes a **real, production-tested redesign architecture** built from the ground up for **Altrope** — **adapted dynamically to any target brand**:
+
+1. **Brand-First Scraping (Zero Hardcoding):** Forces the AI agent to scrape and extract the target website's *own* colors, logo SVG, favicon, real photography, founder details, metrics, and copy first — never reusing another brand's palette.
+2. **Google Fonts Editorial Typography:** `Google Sans Flex` (variable optical sizing, tight `-0.025em` display tracking) paired with `Google Sans Code` for tabular stats and micro-labels.
+3. **Fixed Atmospheric Background:** Non-scrolling warm brand-tinted radial washes + subtle dual-density corner dot matrix across one seamless canvas (zero harsh section dividers).
+4. **Signature Double-Stroke Craft:** Thin high-contrast inner borders wrapped in soft low-opacity white outer halos on announcement pills, 3D dashboard frames, and portrait cards.
+5. **Flat Frosted Glass Navigation Dock:** Scroll-compacting pill navbar with sibling `Products` glass dropdown (bypassing nested `backdrop-filter` bugs), animated 3-line-to-X mobile icon, and spring-unfolding drawer.
+6. **Scroll-Linked Signature Motion:**
+   - Per-character rising & blurring **`SplitText`** gradient headlines + hover lift
+   - Cursor-proximity **`SpecularButton`** conic-gradient CTA ring
+   - 3D perspective **`ContainerScroll`** dashboard frame (dedicated desktop & mobile UI images)
+   - True arc-length **`TextLoop`** curved SVG wave ribbon moving bidirectionally with scroll
+   - Zero-bleed sticky **`ScrollStack`** proof cards + interactive **`GhostFibers`** canvas (paused offscreen via `IntersectionObserver`)
+   - Unified responsive **3D `Folder`** (works identically on mobile & desktop!) with straight centered portal card reader
+   - Bidirectional scroll-drawn **`HowItWorksTimeline`** vertical rail + animated bar chart
+7. **Anti-AI-Slop Copy Discipline:** No unnecessary eyebrow pills, no mid-sentence bullet dots (`·`) or em-dashes (`—`), concise point-to-point copy, equal heading weights, and single clear CTAs.
+8. **Mobile-First 60fps & Universal Static `dist/`:** Smooth route transitions with automatic scroll-to-top (`template.tsx`), throttled `GradualBlur`, mobile GPU optimizations, SEO JSON-LD, and ready-to-drop static `dist/` export for **Cloudflare**, **Vercel**, and **AWS**.
 
 ---
 
